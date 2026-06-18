@@ -5,6 +5,8 @@ const nextConfig: NextConfig = {
   // any static host (GoDaddy shared hosting, Netlify, S3, GitHub Pages, etc.)
   // This site has no API routes, server actions, or ISR, so it qualifies fully.
   output: "export",
+  basePath: "/vswot",
+  assetPrefix: "/vswot",
   trailingSlash: true,
   reactStrictMode: true,
   poweredByHeader: false,
